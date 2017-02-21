@@ -1,2 +1,2 @@
 # About
-Hirez.js is a Node.js module that allows you to query information for [Smite](https://www.smitegame.com/) and [Paladins](https://www.paladins.com/).
+Hirez.js is a Node.js module that allows you to communicate with [Hi-Rez Studio's](https://www.hirezstudios.com/) API Server for [Smite](https://www.smitegame.com/) and [Paladins](https://www.paladins.com/) data.
